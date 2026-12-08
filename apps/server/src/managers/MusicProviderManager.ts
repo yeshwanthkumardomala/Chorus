@@ -1,9 +1,4 @@
-import {
-  RawSearchResponseSchema,
-  SearchParamsSchema,
-  StreamResponseSchema,
-  TrackParamsSchema,
-} from "@beatsync/shared/";
+import { RawSearchResponseSchema, SearchParamsSchema, StreamResponseSchema, TrackParamsSchema } from "@chorus/shared/";
 import type { z } from "zod";
 
 export class MusicProviderManager {

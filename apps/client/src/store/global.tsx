@@ -33,7 +33,7 @@ import {
   SetAudioSourcesType,
   SpatialConfigType,
   epochNow,
-} from "@beatsync/shared";
+} from "@chorus/shared";
 import { Mutex } from "async-mutex";
 import { toast } from "sonner";
 import { create } from "zustand";

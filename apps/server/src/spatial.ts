@@ -1,4 +1,4 @@
-import type { PositionType } from "@beatsync/shared/types/basic";
+import type { PositionType } from "@chorus/shared/types/basic";
 
 function calculateEuclideanDistance(p1: PositionType, p2: PositionType): number {
   const dx = p1.x - p2.x;

@@ -1,4 +1,4 @@
-import { ClientActionEnum } from "@beatsync/shared";
+import { ClientActionEnum } from "@chorus/shared";
 import { handleAudioSourceLoaded } from "@/websocket/handlers/handleAudioSourceLoaded";
 import { handleDeleteAudioSources } from "@/websocket/handlers/handleDeleteAudioSources";
 import { handleLoadDefaultTracks } from "@/websocket/handlers/handleLoadDefaultTracks";

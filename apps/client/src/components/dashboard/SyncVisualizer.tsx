@@ -2,7 +2,7 @@
 
 import { cn } from "@/lib/utils";
 import { useGlobalStore } from "@/store/global";
-import { epochNow } from "@beatsync/shared";
+import { epochNow } from "@chorus/shared";
 import { useEffect, useState } from "react";
 
 const PILL_COUNT = 8;

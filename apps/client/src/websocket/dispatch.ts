@@ -1,4 +1,4 @@
-import type { WSResponseType } from "@beatsync/shared";
+import type { WSResponseType } from "@chorus/shared";
 import { WS_RESPONSE_REGISTRY } from "@/websocket/registry";
 import type { WSResponseContext } from "@/websocket/types";
 

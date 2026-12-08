@@ -1,4 +1,4 @@
-import { ChatMessageType } from "@beatsync/shared";
+import { ChatMessageType } from "@chorus/shared";
 import { create } from "zustand";
 
 interface ChatState {

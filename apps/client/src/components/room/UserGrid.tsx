@@ -2,7 +2,7 @@
 import { useClientId } from "@/hooks/useClientId";
 import { cn } from "@/lib/utils";
 import { useCanMutate, useGlobalStore } from "@/store/global";
-import { ClientDataType, GRID } from "@beatsync/shared";
+import { ClientDataType, GRID } from "@chorus/shared";
 import { ArrowUp, Crown, HeadphonesIcon, Rotate3D } from "lucide-react";
 import { motion } from "motion/react";
 import { memo, useCallback, useEffect, useMemo, useRef, useState } from "react";

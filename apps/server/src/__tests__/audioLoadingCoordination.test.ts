@@ -2,8 +2,8 @@
 // clients reporting loaded → synchronized SCHEDULED_ACTION play. Covers happy path, timeouts, client disconnects
 // mid-load, double-initiation, track removal during loading, and the zero-client guard.
 
-import type { WSBroadcastType } from "@beatsync/shared";
-import type { PlayActionType } from "@beatsync/shared/types/WSRequest";
+import type { WSBroadcastType } from "@chorus/shared";
+import type { PlayActionType } from "@chorus/shared/types/WSRequest";
 import type { ServerWebSocket } from "bun";
 import { afterEach, beforeEach, describe, expect, it, mock, vi } from "bun:test";
 import { mockR2 } from "@/__tests__/mocks/r2";

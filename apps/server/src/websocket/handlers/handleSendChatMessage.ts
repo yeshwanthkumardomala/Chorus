@@ -1,4 +1,4 @@
-import type { SendChatMessageSchema } from "@beatsync/shared/types/WSRequest";
+import type { SendChatMessageSchema } from "@chorus/shared/types/WSRequest";
 import type { ServerWebSocket } from "bun";
 import type { z } from "zod";
 import { IS_DEMO_MODE } from "@/demo";

@@ -1,7 +1,7 @@
 // Tests for RoomManager methods not covered by other test files: NTP/RTT processing,
 // playback state scheduling, syncClient late-join math, and audio source reordering.
 
-import type { WSBroadcastType, WSUnicastType } from "@beatsync/shared";
+import type { WSBroadcastType, WSUnicastType } from "@chorus/shared";
 import type { ServerWebSocket } from "bun";
 import { beforeEach, describe, expect, it, mock } from "bun:test";
 import { mockR2 } from "@/__tests__/mocks/r2";

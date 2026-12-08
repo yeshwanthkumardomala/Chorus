@@ -19,10 +19,10 @@ import type {
   PositionType,
   RoomType,
   WSBroadcastType,
-} from "@beatsync/shared";
-import { ChatMessageSchema, ClientDataSchema, epochNow, LOW_PASS_CONSTANTS, NTP_CONSTANTS } from "@beatsync/shared";
-import { AudioSourceSchema, GRID } from "@beatsync/shared/types/basic";
-import type { SendLocationSchema } from "@beatsync/shared/types/WSRequest";
+} from "@chorus/shared";
+import { ChatMessageSchema, ClientDataSchema, epochNow, LOW_PASS_CONSTANTS, NTP_CONSTANTS } from "@chorus/shared";
+import { AudioSourceSchema, GRID } from "@chorus/shared/types/basic";
+import type { SendLocationSchema } from "@chorus/shared/types/WSRequest";
 import type { ServerWebSocket } from "bun";
 import { z } from "zod";
 

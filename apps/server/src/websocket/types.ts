@@ -1,4 +1,4 @@
-import type { ClientActionEnum, ExtractWSRequestFrom, WSRequestType } from "@beatsync/shared";
+import type { ClientActionEnum, ExtractWSRequestFrom, WSRequestType } from "@chorus/shared";
 import type { ServerWebSocket } from "bun";
 import type { z } from "zod";
 import type { BunServer, WSData } from "@/utils/websocket";

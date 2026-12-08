@@ -1,5 +1,5 @@
-import type { UploadCompleteResponseType, UploadUrlResponseType } from "@beatsync/shared";
-import { GetUploadUrlSchema, UploadCompleteSchema } from "@beatsync/shared";
+import type { UploadCompleteResponseType, UploadUrlResponseType } from "@chorus/shared";
+import { GetUploadUrlSchema, UploadCompleteSchema } from "@chorus/shared";
 import type { BunServer } from "@/utils/websocket";
 import {
   createKey,

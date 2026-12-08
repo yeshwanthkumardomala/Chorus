@@ -11,7 +11,7 @@
  * Run: bun run src/__benchmarks__/ntpProtocol.bench.ts
  */
 
-import { epochNow } from "@beatsync/shared";
+import { epochNow } from "@chorus/shared";
 import type { WSData } from "@/utils/websocket";
 import { handleClose, handleMessage, handleOpen } from "@/routes/websocketHandlers";
 import { handleWebSocketUpgrade } from "@/routes/websocket";
@@ -204,7 +204,7 @@ function stats(values: number[]): { mean: number; median: number; p95: number; m
 
 const NUM_CLIENTS = 5;
 const NUM_MEASUREMENTS = 40;
-const PROBE_INTERVAL_MS = 30; // Match BeatSync's INITIAL_INTERVAL_MS
+const PROBE_INTERVAL_MS = 30; // Match Chorus's INITIAL_INTERVAL_MS
 const ROOM_ID = "bench-room";
 
 async function main() {
@@ -214,7 +214,7 @@ async function main() {
   console.log(`Server listening on port ${port}`);
 
   try {
-    // Run clients in parallel (like real BeatSync usage)
+    // Run clients in parallel (like real Chorus usage)
     const clientPromises = Array.from({ length: NUM_CLIENTS }, (_, i) =>
       runClient({
         port,

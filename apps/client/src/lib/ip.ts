@@ -1,5 +1,5 @@
 import { countryCodeEmoji } from "@/lib/country/countryCode";
-import { LocationSchema, MAX_LOCATION_QUALITY, sanitizeLocationFields, scoreLocationQuality } from "@beatsync/shared";
+import { LocationSchema, MAX_LOCATION_QUALITY, sanitizeLocationFields, scoreLocationQuality } from "@chorus/shared";
 import { z } from "zod";
 import { getCountryName } from "./country/codeToName";
 

@@ -1,5 +1,5 @@
 /**
- * Beatsync Demo Load Test — Simulates the Symposium demo scenario
+ * Chorus Demo Load Test — Simulates the Symposium demo scenario
  *
  * Realistic client flow for DEMO=1 mode:
  *   1. Connect WS with roomId/username/clientId
@@ -535,7 +535,7 @@ function printMetrics(): void {
   const dlFailColor = metrics.audioDownloadFailures === 0 ? c.green : c.red;
 
   console.log(`\n  ${c.bold}${c.cyan}══════════════════════════════════════════════════${c.reset}`);
-  console.log(`  ${c.bold}  BEATSYNC DEMO LOAD TEST RESULTS${c.reset}`);
+  console.log(`  ${c.bold}  CHORUS DEMO LOAD TEST RESULTS${c.reset}`);
   console.log(`  ${c.bold}${c.cyan}══════════════════════════════════════════════════${c.reset}`);
 
   // Config
@@ -658,7 +658,7 @@ function stopLiveReporting(): void {
 // ── Main ─────────────────────────────────────────────────────────────
 
 async function main(): Promise<void> {
-  console.log(`\n  ${c.bold}${c.cyan}Beatsync Demo Load Test${c.reset}`);
+  console.log(`\n  ${c.bold}${c.cyan}Chorus Demo Load Test${c.reset}`);
   console.log(`  ${c.dim}Target:${c.reset} ${c.bold}${TOTAL_CLIENTS}${c.reset} clients → room ${c.bold}${ROOM_ID}${c.reset}`);
   console.log(`  ${c.dim}Server:${c.reset} ${WS_HOST}`);
   console.log(`  ${c.dim}Ramp:${c.reset} ${RAMP_MS}ms ${c.dim}Duration:${c.reset} ${DURATION_S}s`);

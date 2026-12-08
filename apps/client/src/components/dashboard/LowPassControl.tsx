@@ -5,7 +5,7 @@ import { useCanMutate, useGlobalStore } from "@/store/global";
 import { AudioLines } from "lucide-react";
 import { motion } from "motion/react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { LOW_PASS_CONSTANTS } from "@beatsync/shared";
+import { LOW_PASS_CONSTANTS } from "@chorus/shared";
 import { throttle } from "throttle-debounce";
 import { Slider } from "../ui/slider";
 

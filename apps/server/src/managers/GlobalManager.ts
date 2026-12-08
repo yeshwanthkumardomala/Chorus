@@ -1,6 +1,6 @@
 import { AUDIO_FILENAMES, IS_DEMO_MODE } from "@/demo";
 import { RoomManager } from "@/managers/RoomManager";
-import type { DiscoverRoomsType } from "@beatsync/shared";
+import type { DiscoverRoomsType } from "@chorus/shared";
 
 /**
  * GlobalManager is a singleton that manages all active rooms.

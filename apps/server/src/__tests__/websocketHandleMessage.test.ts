@@ -1,7 +1,7 @@
 // Tests handleMessage: JSON parsing, Zod validation, NTP t1 stamping,
 // dispatch to handlers, and error handling for malformed messages.
 
-import type { WSBroadcastType } from "@beatsync/shared";
+import type { WSBroadcastType } from "@chorus/shared";
 import { beforeEach, describe, expect, it, mock } from "bun:test";
 import { mockR2 } from "@/__tests__/mocks/r2";
 import { createMockServer, createMockWs } from "@/__tests__/mocks/websocket";

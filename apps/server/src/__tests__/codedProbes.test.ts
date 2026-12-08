@@ -1,8 +1,8 @@
 // Tests for Huygens-style coded probes: probe field echoing on the server,
 // and the isProbeGapPure purity check logic.
 
-import type { WSUnicastType } from "@beatsync/shared";
-import { NTP_CONSTANTS } from "@beatsync/shared";
+import type { WSUnicastType } from "@chorus/shared";
+import { NTP_CONSTANTS } from "@chorus/shared";
 import { beforeEach, describe, expect, it, mock } from "bun:test";
 import { mockR2 } from "@/__tests__/mocks/r2";
 import { createMockServer, createMockWs } from "@/__tests__/mocks/websocket";

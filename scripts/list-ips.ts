@@ -4,7 +4,7 @@ import { resolve } from "path";
 
 config({ path: resolve(import.meta.dirname, "../apps/server/.env") });
 
-const adminSecret = process.env.DEMO_ADMIN_SECRET ?? "beatsync";
+const adminSecret = process.env.DEMO_ADMIN_SECRET ?? "chorus";
 
 const ifaces = networkInterfaces();
 

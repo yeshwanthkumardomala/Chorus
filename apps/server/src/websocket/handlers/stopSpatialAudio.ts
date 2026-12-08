@@ -1,5 +1,5 @@
-import type { ExtractWSRequestFrom, WSBroadcastType } from "@beatsync/shared";
-import { epochNow } from "@beatsync/shared";
+import type { ExtractWSRequestFrom, WSBroadcastType } from "@chorus/shared";
+import { epochNow } from "@chorus/shared";
 import { sendBroadcast } from "@/utils/responses";
 import { requireCanMutate } from "@/websocket/middlewares";
 import type { HandlerFunction } from "@/websocket/types";

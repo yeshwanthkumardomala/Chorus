@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 #
-# update.sh - Pull, build, and restart the beatsync server
+# update.sh - Pull, build, and restart the chorus server
 #
 set -euo pipefail
 
@@ -21,7 +21,7 @@ bun run --filter server build
 ok "Server built"
 
 warn "Restarting PM2"
-pm2 restart beatsync-server 2>/dev/null || pm2 start pm2.config.js
+pm2 restart chorus-server 2>/dev/null || pm2 start pm2.config.js
 ok "PM2 restarted"
 
 sleep 2
@@ -31,9 +31,9 @@ if curl -sf --max-time 5 http://localhost:8080/ > /dev/null; then
   ok "Server is responding"
 else
   fail "Server is not responding"
-  pm2 logs beatsync-server --lines 20 --nostream
+  pm2 logs chorus-server --lines 20 --nostream
   exit 1
 fi
 
-pm2 show beatsync-server | grep -E "status|uptime|restarts"
+pm2 show chorus-server | grep -E "status|uptime|restarts"
 ok "Deploy complete"

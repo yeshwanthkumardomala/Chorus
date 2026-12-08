@@ -1,4 +1,4 @@
-import type { WSRequestType } from "@beatsync/shared";
+import type { WSRequestType } from "@chorus/shared";
 import type { ServerWebSocket } from "bun";
 import type { BunServer, WSData } from "@/utils/websocket";
 import { WS_REGISTRY } from "@/websocket/registry";

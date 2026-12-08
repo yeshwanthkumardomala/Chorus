@@ -1,4 +1,4 @@
-import { GetAudioSchema } from "@beatsync/shared";
+import { GetAudioSchema } from "@chorus/shared";
 import { errorResponse } from "@/utils/responses";
 import type { BunServer } from "@/utils/websocket";
 import { getPublicAudioUrl } from "@/lib/r2";
