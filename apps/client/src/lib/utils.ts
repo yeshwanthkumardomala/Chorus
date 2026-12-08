@@ -1,5 +1,5 @@
-import type { ClientDataType } from "@beatsync/shared";
-import { R2_AUDIO_FILE_NAME_DELIMITER } from "@beatsync/shared";
+import type { ClientDataType } from "@chorus/shared";
+import { R2_AUDIO_FILE_NAME_DELIMITER } from "@chorus/shared";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 

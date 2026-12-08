@@ -1,6 +1,6 @@
 import { nanoid } from "nanoid";
 
-const CLIENT_ID_KEY = "beatsync-client-id";
+const CLIENT_ID_KEY = "chorus-client-id";
 
 let cachedClientId: string | null = null;
 

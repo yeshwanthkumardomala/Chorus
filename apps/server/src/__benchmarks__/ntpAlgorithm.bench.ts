@@ -10,7 +10,7 @@
  * Run: bun run src/__benchmarks__/ntpAlgorithm.bench.ts
  */
 
-import { epochNow } from "@beatsync/shared";
+import { epochNow } from "@chorus/shared";
 
 // ---------------------------------------------------------------------------
 // Delay profiles

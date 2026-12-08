@@ -1,4 +1,4 @@
-import { ClientActionEnum, epochNow, NTP_CONSTANTS, type NTPResponseMessageType } from "@beatsync/shared";
+import { ClientActionEnum, epochNow, NTP_CONSTANTS, type NTPResponseMessageType } from "@chorus/shared";
 import { sendWSRequest } from "./ws";
 
 // ── Types ──────────────────────────────────────────────────────────

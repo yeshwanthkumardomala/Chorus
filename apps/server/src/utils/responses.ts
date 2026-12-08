@@ -1,4 +1,4 @@
-import type { WSBroadcastType, WSUnicastType } from "@beatsync/shared";
+import type { WSBroadcastType, WSUnicastType } from "@chorus/shared";
 import type { ServerWebSocket } from "bun";
 import type { BunServer, WSData } from "@/utils/websocket";
 

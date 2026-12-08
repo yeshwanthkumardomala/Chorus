@@ -6,7 +6,7 @@ import {
   UploadCompleteResponseType,
   UploadCompleteType,
   UploadUrlResponseType,
-} from "@beatsync/shared";
+} from "@chorus/shared";
 import axios from "axios";
 import { getApiUrl } from "./urls";
 

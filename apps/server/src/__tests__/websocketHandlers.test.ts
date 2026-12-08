@@ -1,4 +1,4 @@
-import type { WSBroadcastType } from "@beatsync/shared";
+import type { WSBroadcastType } from "@chorus/shared";
 import { describe, expect, it, beforeEach, mock } from "bun:test";
 import { createMockServer, createMockWs } from "@/__tests__/mocks/websocket";
 import { handleOpen } from "@/routes/websocketHandlers";

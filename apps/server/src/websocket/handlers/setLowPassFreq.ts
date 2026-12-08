@@ -1,4 +1,4 @@
-import type { ExtractWSRequestFrom } from "@beatsync/shared/types/WSRequest";
+import type { ExtractWSRequestFrom } from "@chorus/shared/types/WSRequest";
 import { requireCanMutate } from "@/websocket/middlewares";
 import type { HandlerFunction } from "@/websocket/types";
 

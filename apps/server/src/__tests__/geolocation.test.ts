@@ -1,5 +1,5 @@
 import { describe, expect, test } from "bun:test";
-import { isValidPlaceName, MAX_LOCATION_QUALITY, sanitizeLocationFields, scoreLocationQuality } from "@beatsync/shared";
+import { isValidPlaceName, MAX_LOCATION_QUALITY, sanitizeLocationFields, scoreLocationQuality } from "@chorus/shared";
 
 describe("isValidPlaceName", () => {
   test("rejects purely numeric codes", () => {

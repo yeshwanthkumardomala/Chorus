@@ -3,7 +3,7 @@
 import { cn } from "@/lib/utils";
 import { useGlobalStore } from "@/store/global";
 import { sendWSRequest } from "@/utils/ws";
-import { ClientActionEnum } from "@beatsync/shared";
+import { ClientActionEnum } from "@chorus/shared";
 import { motion } from "motion/react";
 import { useEffect, useRef, useState } from "react";
 

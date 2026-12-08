@@ -1,5 +1,5 @@
 import type { HandlerFunction } from "@/websocket/types";
-import type { ExtractWSRequestFrom } from "@beatsync/shared";
+import type { ExtractWSRequestFrom } from "@chorus/shared";
 
 // Liveness reply to a server LIVENESS_PING. The actual bookkeeping (markClientSeen)
 // happens centrally in handleMessage for every valid message, so there is

@@ -1,5 +1,5 @@
 import { getFilteredOutputLatencyMs, useGlobalStore } from "@/store/global";
-import { epochNow } from "@beatsync/shared";
+import { epochNow } from "@chorus/shared";
 import { useEffect, useRef } from "react";
 
 const BPM = 55;

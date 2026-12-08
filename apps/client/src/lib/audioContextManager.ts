@@ -1,4 +1,4 @@
-import { LOW_PASS_CONSTANTS } from "@beatsync/shared";
+import { LOW_PASS_CONSTANTS } from "@chorus/shared";
 
 /** iOS 18+ uses a non-standard "interrupted" state (e.g. phone call, Siri) */
 export function isAudioContextPaused(state: AudioContextState | string | undefined | null): boolean {

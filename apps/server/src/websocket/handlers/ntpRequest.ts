@@ -1,5 +1,5 @@
-import type { ExtractWSRequestFrom } from "@beatsync/shared";
-import { epochNow } from "@beatsync/shared";
+import type { ExtractWSRequestFrom } from "@chorus/shared";
+import { epochNow } from "@chorus/shared";
 import { sendUnicast } from "@/utils/responses";
 import { requireRoom } from "@/websocket/middlewares";
 import type { HandlerFunction } from "@/websocket/types";

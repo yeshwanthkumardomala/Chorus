@@ -2,7 +2,7 @@ import { useChatStore } from "@/store/chat";
 import { useGlobalStore } from "@/store/global";
 import { getProbeStats, handleNTPResponse } from "@/utils/ntp";
 import { sendWSRequest } from "@/utils/ws";
-import { ClientActionEnum, ServerActionEnum, type ExtractWSResponseFrom } from "@beatsync/shared";
+import { ClientActionEnum, ServerActionEnum, type ExtractWSResponseFrom } from "@chorus/shared";
 import type { WebsocketResponseRegistry } from "@/websocket/types";
 
 type RoomEvent = ExtractWSResponseFrom["ROOM_EVENT"]["event"];

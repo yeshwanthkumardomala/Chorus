@@ -1,4 +1,4 @@
-import { PlaybackControlsPermissionsEnum } from "@beatsync/shared";
+import { PlaybackControlsPermissionsEnum } from "@chorus/shared";
 import type { ServerWebSocket } from "bun";
 import type { RoomManager } from "@/managers";
 import { globalManager } from "@/managers";

@@ -1,5 +1,5 @@
-import type { ChatMessageType, ClientDataType } from "@beatsync/shared";
-import { epochNow } from "@beatsync/shared";
+import type { ChatMessageType, ClientDataType } from "@chorus/shared";
+import { epochNow } from "@chorus/shared";
 
 /**
  * ChatManager handles all chat-related operations for a room.

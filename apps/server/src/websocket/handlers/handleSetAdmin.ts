@@ -1,4 +1,4 @@
-import type { ExtractWSRequestFrom } from "@beatsync/shared";
+import type { ExtractWSRequestFrom } from "@chorus/shared";
 import { sendBroadcast } from "@/utils/responses";
 import { requireRoomAdmin } from "@/websocket/middlewares";
 import type { HandlerFunction } from "@/websocket/types";

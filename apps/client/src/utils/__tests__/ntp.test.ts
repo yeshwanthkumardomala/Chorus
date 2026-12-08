@@ -3,12 +3,12 @@
 
 import { describe, expect, it, mock } from "bun:test";
 import { calculateOffsetEstimate, calculateWaitTimeMilliseconds, type NTPMeasurement } from "@/utils/ntp";
-import * as shared from "@beatsync/shared";
+import * as shared from "@chorus/shared";
 
 const FROZEN_TIME = 10000;
 
 // Mock epochNow to return a fixed value so wait time math is exact
-mock.module("@beatsync/shared", () => ({
+mock.module("@chorus/shared", () => ({
   ...shared,
   epochNow: () => FROZEN_TIME,
 }));

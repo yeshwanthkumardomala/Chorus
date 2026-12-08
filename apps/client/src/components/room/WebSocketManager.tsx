@@ -8,7 +8,7 @@ import { getWsUrl } from "@/lib/urls";
 import { useGlobalStore } from "@/store/global";
 import { useRoomStore } from "@/store/room";
 import { sendWSRequest } from "@/utils/ws";
-import { ClientActionEnum, WSResponseSchema } from "@beatsync/shared";
+import { ClientActionEnum, WSResponseSchema } from "@chorus/shared";
 import { dispatchWSResponse } from "@/websocket/dispatch";
 import { useEffect } from "react";
 

@@ -1,7 +1,7 @@
 "use client";
 import { useIsMobile } from "@/hooks/useIsMobile";
 import { cn } from "@/lib/utils";
-import { ClientDataType } from "@beatsync/shared";
+import { ClientDataType } from "@chorus/shared";
 import { TooltipPortal } from "@radix-ui/react-tooltip";
 import { Crown, MoreVertical, User } from "lucide-react";
 import { motion } from "motion/react";

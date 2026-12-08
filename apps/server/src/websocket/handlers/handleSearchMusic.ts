@@ -2,7 +2,7 @@ import { IS_DEMO_MODE } from "@/demo";
 import { MUSIC_PROVIDER_MANAGER } from "@/managers/MusicProviderManager";
 import { sendUnicast } from "@/utils/responses";
 import type { HandlerFunction } from "@/websocket/types";
-import type { ExtractWSRequestFrom } from "@beatsync/shared";
+import type { ExtractWSRequestFrom } from "@chorus/shared";
 
 export const handleSearchMusic: HandlerFunction<ExtractWSRequestFrom["SEARCH_MUSIC"]> = async ({ ws, message }) => {
   if (IS_DEMO_MODE) return;

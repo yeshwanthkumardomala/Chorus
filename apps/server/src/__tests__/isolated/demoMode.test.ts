@@ -6,7 +6,7 @@
 // IMPORTANT: This test mocks @/demo with IS_DEMO_MODE=true which affects the global
 // module cache. Run this file in isolation: `bun test src/__tests__/demoMode.test.ts`
 
-import type { WSBroadcastType, WSUnicastType } from "@beatsync/shared";
+import type { WSBroadcastType, WSUnicastType } from "@chorus/shared";
 import { afterEach, beforeEach, describe, expect, it, mock } from "bun:test";
 import sinon from "sinon";
 import { mockR2 } from "@/__tests__/mocks/r2";

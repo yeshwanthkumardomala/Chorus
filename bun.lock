@@ -3,7 +3,7 @@
   "configVersion": 0,
   "workspaces": {
     "": {
-      "name": "beatsync",
+      "name": "chorus",
       "dependencies": {
         "@aws-sdk/s3-request-presigner": "3.1062.0",
       },
@@ -21,7 +21,7 @@
       "name": "client",
       "version": "0.1.0",
       "dependencies": {
-        "@beatsync/shared": "workspace:*",
+        "@chorus/shared": "workspace:*",
         "@dnd-kit/core": "6.3.1",
         "@dnd-kit/modifiers": "9.0.0",
         "@dnd-kit/sortable": "10.0.0",
@@ -87,7 +87,7 @@
       "name": "server",
       "dependencies": {
         "@aws-sdk/client-s3": "3.1062.0",
-        "@beatsync/shared": "workspace:*",
+        "@chorus/shared": "workspace:*",
         "dotenv": "17.4.2",
         "hono": "4.12.23",
         "nanoid": "5.1.11",
@@ -107,7 +107,7 @@
       },
     },
     "packages/shared": {
-      "name": "@beatsync/shared",
+      "name": "@chorus/shared",
       "dependencies": {
         "zod": "4.4.3",
       },
@@ -212,7 +212,7 @@
 
     "@babel/types": ["@babel/types@7.29.0", "", { "dependencies": { "@babel/helper-string-parser": "^7.27.1", "@babel/helper-validator-identifier": "^7.28.5" } }, "sha512-LwdZHpScM4Qz8Xw2iKSzS+cfglZzJGvofQICy7W7v4caru4EaAmyUuO6BGrbyQ2mYV11W0U8j5mBhd14dd3B0A=="],
 
-    "@beatsync/shared": ["@beatsync/shared@workspace:packages/shared"],
+    "@chorus/shared": ["@chorus/shared@workspace:packages/shared"],
 
     "@dnd-kit/accessibility": ["@dnd-kit/accessibility@3.1.1", "", { "dependencies": { "tslib": "^2.0.0" }, "peerDependencies": { "react": ">=16.8.0" } }, "sha512-2P+YgaXF+gRsIihwwY1gCsQSYnu9Zyj2py8kY5fFvUM1qm2WA2u639R6YNVfU4GWr+ZM5mqEsfHZZLoRONbemw=="],
 

@@ -1,7 +1,7 @@
 // Tests handleClose: client removal, CLIENT_CHANGE broadcast, spatial audio cleanup,
 // and room cleanup scheduling when the last client leaves.
 
-import type { WSBroadcastType } from "@beatsync/shared";
+import type { WSBroadcastType } from "@chorus/shared";
 import { afterEach, beforeEach, describe, expect, it, mock } from "bun:test";
 import sinon from "sinon";
 import { mockR2 } from "@/__tests__/mocks/r2";

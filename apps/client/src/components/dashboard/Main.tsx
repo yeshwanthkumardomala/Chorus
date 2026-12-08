@@ -12,7 +12,7 @@ export const Main = () => {
       )}
     >
       <motion.div className="p-6 pt-4">
-        {/* <h1 className="text-xl font-semibold mb-8">BeatSync</h1> */}
+        {/* <h1 className="text-xl font-semibold mb-8">Chorus</h1> */}
         <div className="mb-6">
           <InlineSearch />
         </div>

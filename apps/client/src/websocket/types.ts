@@ -1,4 +1,4 @@
-import type { ExtractWSResponseFrom, ServerActionEnum, WSResponseType } from "@beatsync/shared";
+import type { ExtractWSResponseFrom, ServerActionEnum, WSResponseType } from "@chorus/shared";
 import type { z } from "zod";
 
 // Connection-scoped values handlers may need beyond the store

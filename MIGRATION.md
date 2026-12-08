@@ -1,4 +1,4 @@
-# Beatsync R2 Migration Documentation
+# Chorus R2 Migration Documentation
 
 This document contains implementation details for the Cloudflare R2 integration that replaced the original filesystem-based audio storage.
 
@@ -69,12 +69,12 @@ Client ← R2 Public CDN (direct audio access)
 CLOUDFLARE_ACCOUNT_ID=your_cloudflare_account_id
 CLOUDFLARE_R2_ACCESS_KEY_ID=your_r2_access_key_id
 CLOUDFLARE_R2_SECRET_ACCESS_KEY=your_r2_secret_access_key
-CLOUDFLARE_R2_BUCKET_NAME=beatsync-audio
+CLOUDFLARE_R2_BUCKET_NAME=chorus-audio
 ```
 
 ### R2 Bucket Structure
 ```
-beatsync-audio/
+chorus-audio/
 ├── room-000000/
 │   └── 1749916933051.mp3
 └── room-232344/

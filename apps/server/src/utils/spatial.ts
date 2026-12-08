@@ -1,5 +1,5 @@
-import type { ClientDataType } from "@beatsync/shared";
-import { GRID } from "@beatsync/shared";
+import type { ClientDataType } from "@chorus/shared";
+import { GRID } from "@chorus/shared";
 
 /**
  * Positions clients in a circle around a center point

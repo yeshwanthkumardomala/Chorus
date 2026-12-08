@@ -3,7 +3,7 @@
 import { cn } from "@/lib/utils";
 import { useGlobalStore } from "@/store/global";
 import { sendWSRequest } from "@/utils/ws";
-import { ClientActionEnum, PlaybackControlsPermissionsEnum } from "@beatsync/shared";
+import { ClientActionEnum, PlaybackControlsPermissionsEnum } from "@chorus/shared";
 import { Crown, Play, Users } from "lucide-react";
 import { motion } from "motion/react";
 
